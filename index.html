@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Collectibles Hobby Shop | Home</title>
+  <meta name="description" content="Elite Collectibles Hobby Shop offers trading cards, collector accessories, and custom orders.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="Elite Collectibles homepage">
+      <span class="logo-mark" aria-hidden="true">EC</span>
+      <span>Elite Collectibles</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" aria-label="Primary navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="cart.html">Shopping Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main-content">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <h1 id="hero-title">Premium collectibles for serious fans and new collectors.</h1>
+      <p>Explore trading cards, collector supplies, custom orders, and limited hobby releases from a local shop built around community and customer service.</p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="gallery.html">Shop Featured Items</a>
+        <a class="btn btn-secondary" href="about.html">Request a Custom Order</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Why Collectors Choose Us</h2>
+    <p class="section-intro">The website supports product promotion, customer engagement, and easy contact for customers who want special items or custom orders.</p>
+    <div class="card-grid">
+      <article class="card"><h3>Curated Products</h3><p>Featured items are organized so customers can quickly understand what the shop sells and why the products are valuable.</p></article>
+      <article class="card"><h3>Community Focus</h3><p>The design invites customers to subscribe, ask questions, and build a long-term relationship with the business.</p></article>
+      <article class="card"><h3>Custom Orders</h3><p>The About Us form makes it easy for customers to request specific cards, accessories, or collector bundles.</p></article>
+    </div>
+  </section>
+
+  <section class="section subscribe-box" aria-labelledby="subscribe-title">
+    <div>
+      <h2 id="subscribe-title">Subscribe for restock alerts</h2>
+      <p>Receive updates about featured cards, new accessories, and limited releases.</p>
+    </div>
+    <form id="subscribe-form" class="subscribe-form" novalidate>
+      <label class="sr-only" for="subscribe-email">Email address</label>
+      <input id="subscribe-email" type="email" placeholder="Enter your email" aria-describedby="subscribe-message" required>
+      <button class="btn btn-primary" type="submit">Subscribe</button>
+    </form>
+    <p id="subscribe-message" class="message" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Elite Collectibles Hobby Shop</strong></p>
+    <p>Trading cards, collectible accessories, and custom order support for collectors of all levels.</p>
+    <p>Email: orders@elitecollectibles.example | Phone: (555) 014-2026</p>
+    <p>&copy; 2026 Elite Collectibles Hobby Shop. All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

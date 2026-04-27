@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Collectibles Hobby Shop | Shopping Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="Elite Collectibles homepage">
+      <span class="logo-mark" aria-hidden="true">EC</span>
+      <span>Elite Collectibles</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" aria-label="Primary navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="cart.html">Shopping Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main-content">
+  <section class="section">
+    <h1>Shopping Cart</h1>
+    <p class="section-intro">This custom page uses JavaScript and localStorage to preserve cart items even after the page is refreshed.</p>
+
+    <div class="cart-layout">
+      <article class="info-panel">
+        <h2>View Cart</h2>
+        <p id="empty-cart-message" role="status"></p>
+        <div class="cart-table-wrapper">
+          <table aria-label="Shopping cart items">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+          </table>
+        </div>
+        <p class="cart-total">Total: <span id="cart-total">$0.00</span></p>
+        <div class="cart-actions">
+          <button class="btn btn-primary" onclick="processOrder()">Process Order</button>
+          <button class="btn btn-danger" onclick="clearCart()">Clear Cart</button>
+          <a class="btn btn-secondary" href="gallery.html">Continue Shopping</a>
+        </div>
+      </article>
+
+      <aside class="info-panel">
+        <h2>Storage Explanation</h2>
+        <p><strong>localStorage:</strong> Cart items are saved as JSON so they remain after refresh.</p>
+        <p><strong>sessionStorage:</strong> The order processed status is saved only during the current browser session.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Elite Collectibles Hobby Shop</strong></p>
+    <p>Trading cards, collectible accessories, and custom order support for collectors of all levels.</p>
+    <p>Email: orders@elitecollectibles.example | Phone: (555) 014-2026</p>
+    <p>&copy; 2026 Elite Collectibles Hobby Shop. All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

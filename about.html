@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Collectibles Hobby Shop | About Us</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="Elite Collectibles homepage">
+      <span class="logo-mark" aria-hidden="true">EC</span>
+      <span>Elite Collectibles</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" aria-label="Primary navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="cart.html">Shopping Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main-content">
+  <section class="section">
+    <h1>About Elite Collectibles</h1>
+    <div class="about-layout">
+      <article class="info-panel">
+        <h2>Our Mission</h2>
+        <p>Elite Collectibles Hobby Shop helps customers discover, protect, and enjoy collectible trading cards and hobby accessories. The business focuses on trustworthy service, organized product information, and easy communication for custom orders.</p>
+        <table>
+          <caption>Business Hours</caption>
+          <thead><tr><th>Day</th><th>Hours</th></tr></thead>
+          <tbody>
+            <tr><td>Monday-Friday</td><td>10:00 AM - 7:00 PM</td></tr>
+            <tr><td>Saturday</td><td>10:00 AM - 6:00 PM</td></tr>
+            <tr><td>Sunday</td><td>12:00 PM - 5:00 PM</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="info-panel">
+        <h2>Contact Us</h2>
+        <form id="contact-form" novalidate>
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="request">Custom Order Request</label>
+          <textarea id="request" name="request" rows="6" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Save Request</button>
+          <p id="contact-message" class="form-message" role="alert" aria-live="assertive"></p>
+        </form>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Elite Collectibles Hobby Shop</strong></p>
+    <p>Trading cards, collectible accessories, and custom order support for collectors of all levels.</p>
+    <p>Email: orders@elitecollectibles.example | Phone: (555) 014-2026</p>
+    <p>&copy; 2026 Elite Collectibles Hobby Shop. All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
